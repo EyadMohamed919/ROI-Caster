@@ -20,17 +20,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $message = "Invalid input values.";
     }
 }
+
+require_once __DIR__ . "/header.php";
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>ROI Caster | Real Estate Profit Calculator</title>
-    
-</head>
-<body>
+
 
 <div class="bg-visual">
     <div class="blob"></div>
