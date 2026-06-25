@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>(function(s){s.dataset.zone='11193365',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+    <?php
+    $protocol = "https://";
+    $domain = $_SERVER['HTTP_HOST'];
+    $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+    
+    $clean_path = str_replace('/index.php', '/', $path);
+    $canonical_url = $protocol . $domain . $clean_path;
+    ?>
     <script type="application/ld+json">
     {
     "@context": "https://schema.org",
@@ -16,7 +23,9 @@
     },
     "description": "Calculate real estate ROI, rental yield, and mortgage payments instantly with our glassy financial tools."
     }
-    </script>    
+    </script>   
+    <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>" />
+
     <meta name="description" content="Professional real estate yield and mortgage calculators for investors. Get instant ROI reports with our modern financial tools.">
     <meta name="keywords" content="rental yield calculator, real estate ROI, mortgage calculator 2026, property investment tool">
     <link rel="canonical" href="https://yourdomain.com<?php echo $_SERVER['PHP_SELF']; ?>">
