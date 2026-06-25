@@ -192,6 +192,6 @@
     <div class="nav-links">
         <a href="index.php" class="nav-item">Yield</a>
         <a href="mortgage.php" class="nav-item">Mortgage</a>
-        <a href="appreciation.php" class="nav-item">Appreciation</a>
+        <a href="blog.php" class="nav-item">Blog</a>
     </div>
 </nav>
