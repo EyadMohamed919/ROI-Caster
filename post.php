@@ -3,7 +3,7 @@
 $slug = isset($_GET['slug']) ? $_GET['slug'] : '';
 
 // 2. Load the JSON data
-$json_data = file_get_contents('blog_data/posts.json');
+$json_data = file_get_contents('articles.json');
 $posts = json_decode($json_data, true);
 
 // 3. Find the matching post
